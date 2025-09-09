@@ -1,5 +1,5 @@
 {
-  "name": "@saru/db",
+  "name": "@zenith/db",
   "version": "0.1.0",
   "private": true,
   "main": "./src/index.ts",

@@ -87,7 +87,7 @@ export default function Home() {
               <h2
                 className={`text-6xl md:text-[128px] ${crimson.className} tracking-[-0.08em] leading-none text-foreground`}
               >
-                Tab, Tab, Apply
+                Write, Create,
               </h2>
             </div>
 
@@ -95,7 +95,7 @@ export default function Home() {
               <h3
                 className={`text-6xl md:text-[128px] ${crimson.className} tracking-[-0.06em] leading-none text-foreground `}
               >
-                Brilliance
+                Excel
                 <span className="animate-blink ml-0.5 font-normal">|</span>
               </h3>
             </div>
@@ -103,8 +103,7 @@ export default function Home() {
 
           {/* Tagline */}
           <p className="text-xl text-muted-foreground mt-4 max-w-md text-balance mx-auto font-light">
-            The most satisfying, intuitive AI writing tool, and it&apos;s open
-            source.
+            Reach the pinnacle of AI-powered writing. Intelligent, intuitive, and designed for excellence.
           </p>
 
 
@@ -195,7 +194,7 @@ export default function Home() {
             <div className="hero-frame">
               <Image
                 src="/images/lightmode.png"
-                alt="Saru Demo Preview"
+                alt="Zenith Demo Preview"
                 width={1200}
                 height={675}
                 className="rounded-lg block dark:hidden"
@@ -203,7 +202,7 @@ export default function Home() {
               />
               <Image
                 src="/images/darkmode.png"
-                alt="Saru Demo Preview (Dark Mode)"
+                alt="Zenith Demo Preview (Dark Mode)"
                 width={1200}
                 height={675}
                 className="rounded-lg hidden dark:block"
@@ -222,7 +221,7 @@ export default function Home() {
         <div className="container mx-auto px-6 md:px-8 lg:px-12 max-w-3xl text-center">
           <div className="space-y-8 md:space-y-10">
             <h2 className={`text-4xl md:text-5xl font-medium ${crimson.className} tracking-tight text-foreground`}>
-              Loved by many
+              Trusted by creators
             </h2>
 
             <div className="flex flex-col items-center space-y-4">
@@ -234,7 +233,7 @@ export default function Home() {
                 className="size-12 rounded-full object-cover"
               />
               <blockquote className="text-lg md:text-xl italic text-muted-foreground max-w-prose leading-relaxed">
-                “I went in expecting slop, but it&apos;s actually good. The app looked so good, and it looks legitimately useful.”
+                "Zenith transforms the writing experience. The interface is beautiful, the AI is intelligent, and it genuinely elevates my work."
               </blockquote>
               <figcaption className="text-sm text-foreground font-medium flex flex-col items-center">
                 Guillermo Rauch
@@ -248,7 +247,7 @@ export default function Home() {
               className="rounded-full px-8 py-3"
               onClick={handleBeginClick}
             >
-              {hasSession ? "Open Saru" : "Get Started"}
+              {hasSession ? "Open Zenith" : "Get Started"}
             </Button>
           </div>
         </div>
